@@ -1,0 +1,131 @@
+# token	POS	arti	sumber
+i	Det	penanda orang (nama/kerabat)	001,004,015
+ni	Det	penanda orang (umumnya perempuan)	001,004,015
+wayan	PropNoun	Wayan	001,004,015
+made	PropNoun	Made	001,004,015
+ketut	PropNoun	Ketut	001,015
+nyoman	PropNoun	Nyoman	001,015
+putu	PropNoun	Putu	001,004
+luh	PropNoun	Luh	001,004
+kadek	PropNoun	Kadek	004,015
+budi	PropNoun	Budi	revisi-v1
+sari	PropNoun	Sari (unsur nama lengkap)	revisi-v1
+tiang	Pronoun	saya	004,015
+ia	Pronoun	dia	004,015
+iraga	Pronoun	kita	004
+nyai	Pronoun	kamu	015
+meme	Noun_Orang	ibu	001,004,015
+bapa	Noun_Orang	ayah	001,004,015
+guru	Noun_Orang	guru	001,004,015
+pekak	Noun_Orang	kakek	004,015
+dadong	Noun_Orang	nenek	004,015
+mbok	Noun_Orang	kakak perempuan	004
+beli	Noun_Orang	kakak laki-laki	004
+murid	Noun_Orang	murid	004
+cerik-cerike	Noun_Def	anak-anak itu	001
+bikule	Noun_Def	tikus itu	015
+cicinge	Noun_Def	anjing itu	015
+meonge	Noun_Def	kucing itu	015
+siape	Noun_Def	ayam itu	015
+sampine	Noun_Def	sapi itu	015
+nasine	Noun_Def	nasi itu	015
+adine	Noun_Def	adiknya	revisi-v1
+bajune	Noun_Def	bajunya	revisi-v1
+bé	Noun	ikan	001
+natah	Noun	halaman rumah	001,004,015
+baju	Noun	baju	001,004
+buku	Noun	buku	001,004,015
+surat	Noun	surat	001,004,015
+bunga	Noun	bunga	001,004,015
+biu	Noun	pisang	001,004,015
+jaja	Noun	kue	001,004,015
+paon	Noun	dapur	001
+kayu	Noun	kayu	001,004,015
+abian	Noun	kebun/ladang	001,004,015
+kuluk	Noun	anjing	001
+carik	Noun	sawah	001,004,015
+sekolah	Noun	sekolah	001,015
+sampi	Noun	sapi	001,004,015
+peken	Noun	pasar	001
+salak	Noun	salak	001
+warung	Noun	warung	001
+tiuk	Noun	pisau	001
+banten	Noun	sesajen	001,015
+pura	Noun	pura	001,004,015
+jagung	Noun	jagung	001,004,015
+umah	Noun	rumah	001
+tas	Noun	tas	001
+bebek	Noun	bebek	004
+yeh	Noun	air	004
+canang	Noun	canang	004
+pasar	Noun	pasar	004,015
+toko	Noun	toko	004
+tegal	Noun	ladang	004
+jukut	Noun	rumput	015
+nasi	Noun	nasi	015
+kopi	Noun	kopi	015
+kain	Noun	kain	015
+tegalan	Noun	ladang	015
+bale	Noun	balai	015
+dapur	Noun	dapur	015
+sepatu	Noun	sepatu	revisi-v1
+selimut	Noun	selimut	revisi-v1
+sayur	Noun	sayur	revisi-v1
+bekel	Noun	bekal	revisi-v1
+gede	Adj	besar	001,015
+cenik	Adj	kecil	001,004,015
+barak	Adj	merah	001,004,015
+anyar	Adj	baru	004,015
+putih	Adj	putih	004,015
+panes	Adj	panas	015
+kuning	Adj	kuning	015
+ento	Dem	itu	001
+ene	Dem	ini	001
+telung	Num	tiga (bentuk terikat)	001
+patang	Num	empat (bentuk terikat)	001
+kalih	Num	dua	004
+lima	Num	lima	004,015
+dua	Num	dua	015
+telu	Num	tiga	015
+pat	Num	empat	015
+bungkul	Clf	buah	001
+ukud	Clf	ekor	004
+iji	Clf	buah	004
+suba	Adv	sudah	001,004,015
+lakar	Adv	akan	001,004,015
+biasane	Adv	biasanya	001,004,015
+kari	Adv	sedang/masih	015
+sedeng	Adv	sedang	004
+enu	Adv	masih	004
+jani	AdvT	sekarang	004,015
+tuni	AdvT	tadi	004,015
+mani	AdvT	besok	004,015
+di	Prep	di	001,004,015
+ka	Prep	ke	001,004,015
+uli	Prep	dari	001,004,015
+ajak	Prep	bersama/dengan	001
+ring	Prep	di (ragam halus)	revisi-v1
+memula	Verb_Trans	menanam	001,004,015
+nyampat	Verb_Trans	menyapu	001,004,015
+ngumbah	Verb_Trans	mencuci	001
+meli	Verb_Trans	membeli	001,004,015
+ngaba	Verb_Trans	membawa	001,004,015
+ngadep	Verb_Trans	menjual	001,004,015
+nulis	Verb_Trans	menulis	001,004,015
+maca	Verb_Trans	membaca	001,004,015
+nyiram	Verb_Trans	menyiram	001,015
+ngae	Verb_Trans	membuat	001,015
+nyemak	Verb_Trans	mengambil	001,004,015
+mepe	Verb_Trans	menjemur	001
+ngalap	Verb_Trans	memetik	001
+ningalin	Verb_Trans	melihat	001
+ngalih	Verb_Trans	mencari	001,004,015
+nyilih	Verb_Trans	meminjam	001
+numbas	Verb_Trans	membeli	004
+nyuun	Verb_Trans	menjunjung	004,015
+ngubuh	Verb_Trans	memelihara	015
+ngadol	Verb_Trans	menjual	015
+ngarit	Verb_Trans	memotong rumput	015
+ngamah	Verb_Trans	makan	015
+nginem	Verb_Trans	minum	015
+negen	Verb_Trans	memikul	revisi-v1

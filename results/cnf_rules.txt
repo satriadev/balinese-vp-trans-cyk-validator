@@ -1,0 +1,396 @@
+# CNF dari grammar v1; start = K
+C001: K → S X1    # asal: R01
+C002: K → S X2    # asal: R02
+C003: X1 → P O    # asal: (bantu)
+C004: X2 → P X3    # asal: (bantu)
+C005: X3 → O Ket    # asal: (bantu)
+C006: S → Det Noun_Orang    # asal: R03 ∘ R15
+C007: S → Det PropNoun    # asal: R03 ∘ R16
+C008: S → Det FullName    # asal: R03 ∘ R17
+C009: S → Noun Adj    # asal: R03 ∘ R19
+C010: S → Noun_Orang Adj    # asal: R03 ∘ R20
+C011: S → Noun NumP    # asal: R03 ∘ R21
+C012: S → Noun Dem    # asal: R03 ∘ R22
+C013: S → Noun X4    # asal: R03 ∘ R23
+C014: S → 'bé'    # asal: R03 ∘ R10 ∘ LX033
+C015: S → 'natah'    # asal: R03 ∘ R10 ∘ LX034
+C016: S → 'baju'    # asal: R03 ∘ R10 ∘ LX035
+C017: S → 'buku'    # asal: R03 ∘ R10 ∘ LX036
+C018: S → 'surat'    # asal: R03 ∘ R10 ∘ LX037
+C019: S → 'bunga'    # asal: R03 ∘ R10 ∘ LX038
+C020: S → 'biu'    # asal: R03 ∘ R10 ∘ LX039
+C021: S → 'jaja'    # asal: R03 ∘ R10 ∘ LX040
+C022: S → 'paon'    # asal: R03 ∘ R10 ∘ LX041
+C023: S → 'kayu'    # asal: R03 ∘ R10 ∘ LX042
+C024: S → 'abian'    # asal: R03 ∘ R10 ∘ LX043
+C025: S → 'kuluk'    # asal: R03 ∘ R10 ∘ LX044
+C026: S → 'carik'    # asal: R03 ∘ R10 ∘ LX045
+C027: S → 'sekolah'    # asal: R03 ∘ R10 ∘ LX046
+C028: S → 'sampi'    # asal: R03 ∘ R10 ∘ LX047
+C029: S → 'peken'    # asal: R03 ∘ R10 ∘ LX048
+C030: S → 'salak'    # asal: R03 ∘ R10 ∘ LX049
+C031: S → 'warung'    # asal: R03 ∘ R10 ∘ LX050
+C032: S → 'tiuk'    # asal: R03 ∘ R10 ∘ LX051
+C033: S → 'banten'    # asal: R03 ∘ R10 ∘ LX052
+C034: S → 'pura'    # asal: R03 ∘ R10 ∘ LX053
+C035: S → 'jagung'    # asal: R03 ∘ R10 ∘ LX054
+C036: S → 'umah'    # asal: R03 ∘ R10 ∘ LX055
+C037: S → 'tas'    # asal: R03 ∘ R10 ∘ LX056
+C038: S → 'bebek'    # asal: R03 ∘ R10 ∘ LX057
+C039: S → 'yeh'    # asal: R03 ∘ R10 ∘ LX058
+C040: S → 'canang'    # asal: R03 ∘ R10 ∘ LX059
+C041: S → 'pasar'    # asal: R03 ∘ R10 ∘ LX060
+C042: S → 'toko'    # asal: R03 ∘ R10 ∘ LX061
+C043: S → 'tegal'    # asal: R03 ∘ R10 ∘ LX062
+C044: S → 'jukut'    # asal: R03 ∘ R10 ∘ LX063
+C045: S → 'nasi'    # asal: R03 ∘ R10 ∘ LX064
+C046: S → 'kopi'    # asal: R03 ∘ R10 ∘ LX065
+C047: S → 'kain'    # asal: R03 ∘ R10 ∘ LX066
+C048: S → 'tegalan'    # asal: R03 ∘ R10 ∘ LX067
+C049: S → 'bale'    # asal: R03 ∘ R10 ∘ LX068
+C050: S → 'dapur'    # asal: R03 ∘ R10 ∘ LX069
+C051: S → 'sepatu'    # asal: R03 ∘ R10 ∘ LX070
+C052: S → 'selimut'    # asal: R03 ∘ R10 ∘ LX071
+C053: S → 'sayur'    # asal: R03 ∘ R10 ∘ LX072
+C054: S → 'bekel'    # asal: R03 ∘ R10 ∘ LX073
+C055: S → 'meme'    # asal: R03 ∘ R11 ∘ LX016
+C056: S → 'bapa'    # asal: R03 ∘ R11 ∘ LX017
+C057: S → 'guru'    # asal: R03 ∘ R11 ∘ LX018
+C058: S → 'pekak'    # asal: R03 ∘ R11 ∘ LX019
+C059: S → 'dadong'    # asal: R03 ∘ R11 ∘ LX020
+C060: S → 'mbok'    # asal: R03 ∘ R11 ∘ LX021
+C061: S → 'beli'    # asal: R03 ∘ R11 ∘ LX022
+C062: S → 'murid'    # asal: R03 ∘ R11 ∘ LX023
+C063: S → 'cerik-cerike'    # asal: R03 ∘ R12 ∘ LX024
+C064: S → 'bikule'    # asal: R03 ∘ R12 ∘ LX025
+C065: S → 'cicinge'    # asal: R03 ∘ R12 ∘ LX026
+C066: S → 'meonge'    # asal: R03 ∘ R12 ∘ LX027
+C067: S → 'siape'    # asal: R03 ∘ R12 ∘ LX028
+C068: S → 'sampine'    # asal: R03 ∘ R12 ∘ LX029
+C069: S → 'nasine'    # asal: R03 ∘ R12 ∘ LX030
+C070: S → 'adine'    # asal: R03 ∘ R12 ∘ LX031
+C071: S → 'bajune'    # asal: R03 ∘ R12 ∘ LX032
+C072: S → 'wayan'    # asal: R03 ∘ R13 ∘ LX003
+C073: S → 'made'    # asal: R03 ∘ R13 ∘ LX004
+C074: S → 'ketut'    # asal: R03 ∘ R13 ∘ LX005
+C075: S → 'nyoman'    # asal: R03 ∘ R13 ∘ LX006
+C076: S → 'putu'    # asal: R03 ∘ R13 ∘ LX007
+C077: S → 'luh'    # asal: R03 ∘ R13 ∘ LX008
+C078: S → 'kadek'    # asal: R03 ∘ R13 ∘ LX009
+C079: S → 'budi'    # asal: R03 ∘ R13 ∘ LX010
+C080: S → 'sari'    # asal: R03 ∘ R13 ∘ LX011
+C081: S → 'tiang'    # asal: R03 ∘ R14 ∘ LX012
+C082: S → 'ia'    # asal: R03 ∘ R14 ∘ LX013
+C083: S → 'iraga'    # asal: R03 ∘ R14 ∘ LX014
+C084: S → 'nyai'    # asal: R03 ∘ R14 ∘ LX015
+C085: P → Adv Verb_Trans    # asal: R04 ∘ R09
+C086: P → 'memula'    # asal: R04 ∘ R08 ∘ LX107
+C087: P → 'nyampat'    # asal: R04 ∘ R08 ∘ LX108
+C088: P → 'ngumbah'    # asal: R04 ∘ R08 ∘ LX109
+C089: P → 'meli'    # asal: R04 ∘ R08 ∘ LX110
+C090: P → 'ngaba'    # asal: R04 ∘ R08 ∘ LX111
+C091: P → 'ngadep'    # asal: R04 ∘ R08 ∘ LX112
+C092: P → 'nulis'    # asal: R04 ∘ R08 ∘ LX113
+C093: P → 'maca'    # asal: R04 ∘ R08 ∘ LX114
+C094: P → 'nyiram'    # asal: R04 ∘ R08 ∘ LX115
+C095: P → 'ngae'    # asal: R04 ∘ R08 ∘ LX116
+C096: P → 'nyemak'    # asal: R04 ∘ R08 ∘ LX117
+C097: P → 'mepe'    # asal: R04 ∘ R08 ∘ LX118
+C098: P → 'ngalap'    # asal: R04 ∘ R08 ∘ LX119
+C099: P → 'ningalin'    # asal: R04 ∘ R08 ∘ LX120
+C100: P → 'ngalih'    # asal: R04 ∘ R08 ∘ LX121
+C101: P → 'nyilih'    # asal: R04 ∘ R08 ∘ LX122
+C102: P → 'numbas'    # asal: R04 ∘ R08 ∘ LX123
+C103: P → 'nyuun'    # asal: R04 ∘ R08 ∘ LX124
+C104: P → 'ngubuh'    # asal: R04 ∘ R08 ∘ LX125
+C105: P → 'ngadol'    # asal: R04 ∘ R08 ∘ LX126
+C106: P → 'ngarit'    # asal: R04 ∘ R08 ∘ LX127
+C107: P → 'ngamah'    # asal: R04 ∘ R08 ∘ LX128
+C108: P → 'nginem'    # asal: R04 ∘ R08 ∘ LX129
+C109: P → 'negen'    # asal: R04 ∘ R08 ∘ LX130
+C110: O → Det Noun_Orang    # asal: R05 ∘ R15
+C111: O → Det PropNoun    # asal: R05 ∘ R16
+C112: O → Det FullName    # asal: R05 ∘ R17
+C113: O → Noun Adj    # asal: R05 ∘ R19
+C114: O → Noun_Orang Adj    # asal: R05 ∘ R20
+C115: O → Noun NumP    # asal: R05 ∘ R21
+C116: O → Noun Dem    # asal: R05 ∘ R22
+C117: O → Noun X4    # asal: R05 ∘ R23
+C118: O → 'bé'    # asal: R05 ∘ R10 ∘ LX033
+C119: O → 'natah'    # asal: R05 ∘ R10 ∘ LX034
+C120: O → 'baju'    # asal: R05 ∘ R10 ∘ LX035
+C121: O → 'buku'    # asal: R05 ∘ R10 ∘ LX036
+C122: O → 'surat'    # asal: R05 ∘ R10 ∘ LX037
+C123: O → 'bunga'    # asal: R05 ∘ R10 ∘ LX038
+C124: O → 'biu'    # asal: R05 ∘ R10 ∘ LX039
+C125: O → 'jaja'    # asal: R05 ∘ R10 ∘ LX040
+C126: O → 'paon'    # asal: R05 ∘ R10 ∘ LX041
+C127: O → 'kayu'    # asal: R05 ∘ R10 ∘ LX042
+C128: O → 'abian'    # asal: R05 ∘ R10 ∘ LX043
+C129: O → 'kuluk'    # asal: R05 ∘ R10 ∘ LX044
+C130: O → 'carik'    # asal: R05 ∘ R10 ∘ LX045
+C131: O → 'sekolah'    # asal: R05 ∘ R10 ∘ LX046
+C132: O → 'sampi'    # asal: R05 ∘ R10 ∘ LX047
+C133: O → 'peken'    # asal: R05 ∘ R10 ∘ LX048
+C134: O → 'salak'    # asal: R05 ∘ R10 ∘ LX049
+C135: O → 'warung'    # asal: R05 ∘ R10 ∘ LX050
+C136: O → 'tiuk'    # asal: R05 ∘ R10 ∘ LX051
+C137: O → 'banten'    # asal: R05 ∘ R10 ∘ LX052
+C138: O → 'pura'    # asal: R05 ∘ R10 ∘ LX053
+C139: O → 'jagung'    # asal: R05 ∘ R10 ∘ LX054
+C140: O → 'umah'    # asal: R05 ∘ R10 ∘ LX055
+C141: O → 'tas'    # asal: R05 ∘ R10 ∘ LX056
+C142: O → 'bebek'    # asal: R05 ∘ R10 ∘ LX057
+C143: O → 'yeh'    # asal: R05 ∘ R10 ∘ LX058
+C144: O → 'canang'    # asal: R05 ∘ R10 ∘ LX059
+C145: O → 'pasar'    # asal: R05 ∘ R10 ∘ LX060
+C146: O → 'toko'    # asal: R05 ∘ R10 ∘ LX061
+C147: O → 'tegal'    # asal: R05 ∘ R10 ∘ LX062
+C148: O → 'jukut'    # asal: R05 ∘ R10 ∘ LX063
+C149: O → 'nasi'    # asal: R05 ∘ R10 ∘ LX064
+C150: O → 'kopi'    # asal: R05 ∘ R10 ∘ LX065
+C151: O → 'kain'    # asal: R05 ∘ R10 ∘ LX066
+C152: O → 'tegalan'    # asal: R05 ∘ R10 ∘ LX067
+C153: O → 'bale'    # asal: R05 ∘ R10 ∘ LX068
+C154: O → 'dapur'    # asal: R05 ∘ R10 ∘ LX069
+C155: O → 'sepatu'    # asal: R05 ∘ R10 ∘ LX070
+C156: O → 'selimut'    # asal: R05 ∘ R10 ∘ LX071
+C157: O → 'sayur'    # asal: R05 ∘ R10 ∘ LX072
+C158: O → 'bekel'    # asal: R05 ∘ R10 ∘ LX073
+C159: O → 'meme'    # asal: R05 ∘ R11 ∘ LX016
+C160: O → 'bapa'    # asal: R05 ∘ R11 ∘ LX017
+C161: O → 'guru'    # asal: R05 ∘ R11 ∘ LX018
+C162: O → 'pekak'    # asal: R05 ∘ R11 ∘ LX019
+C163: O → 'dadong'    # asal: R05 ∘ R11 ∘ LX020
+C164: O → 'mbok'    # asal: R05 ∘ R11 ∘ LX021
+C165: O → 'beli'    # asal: R05 ∘ R11 ∘ LX022
+C166: O → 'murid'    # asal: R05 ∘ R11 ∘ LX023
+C167: O → 'cerik-cerike'    # asal: R05 ∘ R12 ∘ LX024
+C168: O → 'bikule'    # asal: R05 ∘ R12 ∘ LX025
+C169: O → 'cicinge'    # asal: R05 ∘ R12 ∘ LX026
+C170: O → 'meonge'    # asal: R05 ∘ R12 ∘ LX027
+C171: O → 'siape'    # asal: R05 ∘ R12 ∘ LX028
+C172: O → 'sampine'    # asal: R05 ∘ R12 ∘ LX029
+C173: O → 'nasine'    # asal: R05 ∘ R12 ∘ LX030
+C174: O → 'adine'    # asal: R05 ∘ R12 ∘ LX031
+C175: O → 'bajune'    # asal: R05 ∘ R12 ∘ LX032
+C176: O → 'wayan'    # asal: R05 ∘ R13 ∘ LX003
+C177: O → 'made'    # asal: R05 ∘ R13 ∘ LX004
+C178: O → 'ketut'    # asal: R05 ∘ R13 ∘ LX005
+C179: O → 'nyoman'    # asal: R05 ∘ R13 ∘ LX006
+C180: O → 'putu'    # asal: R05 ∘ R13 ∘ LX007
+C181: O → 'luh'    # asal: R05 ∘ R13 ∘ LX008
+C182: O → 'kadek'    # asal: R05 ∘ R13 ∘ LX009
+C183: O → 'budi'    # asal: R05 ∘ R13 ∘ LX010
+C184: O → 'sari'    # asal: R05 ∘ R13 ∘ LX011
+C185: O → 'tiang'    # asal: R05 ∘ R14 ∘ LX012
+C186: O → 'ia'    # asal: R05 ∘ R14 ∘ LX013
+C187: O → 'iraga'    # asal: R05 ∘ R14 ∘ LX014
+C188: O → 'nyai'    # asal: R05 ∘ R14 ∘ LX015
+C189: Ket → Prep NP    # asal: R06 ∘ R26
+C190: Ket → 'jani'    # asal: R07 ∘ LX099
+C191: Ket → 'tuni'    # asal: R07 ∘ LX100
+C192: Ket → 'mani'    # asal: R07 ∘ LX101
+C193: NP → Det Noun_Orang    # asal: R15
+C194: NP → Det PropNoun    # asal: R16
+C195: NP → Det FullName    # asal: R17
+C196: NP → Noun Adj    # asal: R19
+C197: NP → Noun_Orang Adj    # asal: R20
+C198: NP → Noun NumP    # asal: R21
+C199: NP → Noun Dem    # asal: R22
+C200: NP → Noun X4    # asal: R23
+C201: NP → 'bé'    # asal: R10 ∘ LX033
+C202: NP → 'natah'    # asal: R10 ∘ LX034
+C203: NP → 'baju'    # asal: R10 ∘ LX035
+C204: NP → 'buku'    # asal: R10 ∘ LX036
+C205: NP → 'surat'    # asal: R10 ∘ LX037
+C206: NP → 'bunga'    # asal: R10 ∘ LX038
+C207: NP → 'biu'    # asal: R10 ∘ LX039
+C208: NP → 'jaja'    # asal: R10 ∘ LX040
+C209: NP → 'paon'    # asal: R10 ∘ LX041
+C210: NP → 'kayu'    # asal: R10 ∘ LX042
+C211: NP → 'abian'    # asal: R10 ∘ LX043
+C212: NP → 'kuluk'    # asal: R10 ∘ LX044
+C213: NP → 'carik'    # asal: R10 ∘ LX045
+C214: NP → 'sekolah'    # asal: R10 ∘ LX046
+C215: NP → 'sampi'    # asal: R10 ∘ LX047
+C216: NP → 'peken'    # asal: R10 ∘ LX048
+C217: NP → 'salak'    # asal: R10 ∘ LX049
+C218: NP → 'warung'    # asal: R10 ∘ LX050
+C219: NP → 'tiuk'    # asal: R10 ∘ LX051
+C220: NP → 'banten'    # asal: R10 ∘ LX052
+C221: NP → 'pura'    # asal: R10 ∘ LX053
+C222: NP → 'jagung'    # asal: R10 ∘ LX054
+C223: NP → 'umah'    # asal: R10 ∘ LX055
+C224: NP → 'tas'    # asal: R10 ∘ LX056
+C225: NP → 'bebek'    # asal: R10 ∘ LX057
+C226: NP → 'yeh'    # asal: R10 ∘ LX058
+C227: NP → 'canang'    # asal: R10 ∘ LX059
+C228: NP → 'pasar'    # asal: R10 ∘ LX060
+C229: NP → 'toko'    # asal: R10 ∘ LX061
+C230: NP → 'tegal'    # asal: R10 ∘ LX062
+C231: NP → 'jukut'    # asal: R10 ∘ LX063
+C232: NP → 'nasi'    # asal: R10 ∘ LX064
+C233: NP → 'kopi'    # asal: R10 ∘ LX065
+C234: NP → 'kain'    # asal: R10 ∘ LX066
+C235: NP → 'tegalan'    # asal: R10 ∘ LX067
+C236: NP → 'bale'    # asal: R10 ∘ LX068
+C237: NP → 'dapur'    # asal: R10 ∘ LX069
+C238: NP → 'sepatu'    # asal: R10 ∘ LX070
+C239: NP → 'selimut'    # asal: R10 ∘ LX071
+C240: NP → 'sayur'    # asal: R10 ∘ LX072
+C241: NP → 'bekel'    # asal: R10 ∘ LX073
+C242: NP → 'meme'    # asal: R11 ∘ LX016
+C243: NP → 'bapa'    # asal: R11 ∘ LX017
+C244: NP → 'guru'    # asal: R11 ∘ LX018
+C245: NP → 'pekak'    # asal: R11 ∘ LX019
+C246: NP → 'dadong'    # asal: R11 ∘ LX020
+C247: NP → 'mbok'    # asal: R11 ∘ LX021
+C248: NP → 'beli'    # asal: R11 ∘ LX022
+C249: NP → 'murid'    # asal: R11 ∘ LX023
+C250: NP → 'cerik-cerike'    # asal: R12 ∘ LX024
+C251: NP → 'bikule'    # asal: R12 ∘ LX025
+C252: NP → 'cicinge'    # asal: R12 ∘ LX026
+C253: NP → 'meonge'    # asal: R12 ∘ LX027
+C254: NP → 'siape'    # asal: R12 ∘ LX028
+C255: NP → 'sampine'    # asal: R12 ∘ LX029
+C256: NP → 'nasine'    # asal: R12 ∘ LX030
+C257: NP → 'adine'    # asal: R12 ∘ LX031
+C258: NP → 'bajune'    # asal: R12 ∘ LX032
+C259: NP → 'wayan'    # asal: R13 ∘ LX003
+C260: NP → 'made'    # asal: R13 ∘ LX004
+C261: NP → 'ketut'    # asal: R13 ∘ LX005
+C262: NP → 'nyoman'    # asal: R13 ∘ LX006
+C263: NP → 'putu'    # asal: R13 ∘ LX007
+C264: NP → 'luh'    # asal: R13 ∘ LX008
+C265: NP → 'kadek'    # asal: R13 ∘ LX009
+C266: NP → 'budi'    # asal: R13 ∘ LX010
+C267: NP → 'sari'    # asal: R13 ∘ LX011
+C268: NP → 'tiang'    # asal: R14 ∘ LX012
+C269: NP → 'ia'    # asal: R14 ∘ LX013
+C270: NP → 'iraga'    # asal: R14 ∘ LX014
+C271: NP → 'nyai'    # asal: R14 ∘ LX015
+C272: FullName → PropNoun PropNoun    # asal: R18
+C273: X4 → Adj Dem    # asal: (bantu)
+C274: NumP → Num Clf    # asal: R25
+C275: NumP → 'telung'    # asal: R24 ∘ LX083
+C276: NumP → 'patang'    # asal: R24 ∘ LX084
+C277: NumP → 'kalih'    # asal: R24 ∘ LX085
+C278: NumP → 'lima'    # asal: R24 ∘ LX086
+C279: NumP → 'dua'    # asal: R24 ∘ LX087
+C280: NumP → 'telu'    # asal: R24 ∘ LX088
+C281: NumP → 'pat'    # asal: R24 ∘ LX089
+C282: Det → 'i'    # asal: LX001
+C283: Det → 'ni'    # asal: LX002
+C284: PropNoun → 'wayan'    # asal: LX003
+C285: PropNoun → 'made'    # asal: LX004
+C286: PropNoun → 'ketut'    # asal: LX005
+C287: PropNoun → 'nyoman'    # asal: LX006
+C288: PropNoun → 'putu'    # asal: LX007
+C289: PropNoun → 'luh'    # asal: LX008
+C290: PropNoun → 'kadek'    # asal: LX009
+C291: PropNoun → 'budi'    # asal: LX010
+C292: PropNoun → 'sari'    # asal: LX011
+C293: Noun_Orang → 'meme'    # asal: LX016
+C294: Noun_Orang → 'bapa'    # asal: LX017
+C295: Noun_Orang → 'guru'    # asal: LX018
+C296: Noun_Orang → 'pekak'    # asal: LX019
+C297: Noun_Orang → 'dadong'    # asal: LX020
+C298: Noun_Orang → 'mbok'    # asal: LX021
+C299: Noun_Orang → 'beli'    # asal: LX022
+C300: Noun_Orang → 'murid'    # asal: LX023
+C301: Noun → 'bé'    # asal: LX033
+C302: Noun → 'natah'    # asal: LX034
+C303: Noun → 'baju'    # asal: LX035
+C304: Noun → 'buku'    # asal: LX036
+C305: Noun → 'surat'    # asal: LX037
+C306: Noun → 'bunga'    # asal: LX038
+C307: Noun → 'biu'    # asal: LX039
+C308: Noun → 'jaja'    # asal: LX040
+C309: Noun → 'paon'    # asal: LX041
+C310: Noun → 'kayu'    # asal: LX042
+C311: Noun → 'abian'    # asal: LX043
+C312: Noun → 'kuluk'    # asal: LX044
+C313: Noun → 'carik'    # asal: LX045
+C314: Noun → 'sekolah'    # asal: LX046
+C315: Noun → 'sampi'    # asal: LX047
+C316: Noun → 'peken'    # asal: LX048
+C317: Noun → 'salak'    # asal: LX049
+C318: Noun → 'warung'    # asal: LX050
+C319: Noun → 'tiuk'    # asal: LX051
+C320: Noun → 'banten'    # asal: LX052
+C321: Noun → 'pura'    # asal: LX053
+C322: Noun → 'jagung'    # asal: LX054
+C323: Noun → 'umah'    # asal: LX055
+C324: Noun → 'tas'    # asal: LX056
+C325: Noun → 'bebek'    # asal: LX057
+C326: Noun → 'yeh'    # asal: LX058
+C327: Noun → 'canang'    # asal: LX059
+C328: Noun → 'pasar'    # asal: LX060
+C329: Noun → 'toko'    # asal: LX061
+C330: Noun → 'tegal'    # asal: LX062
+C331: Noun → 'jukut'    # asal: LX063
+C332: Noun → 'nasi'    # asal: LX064
+C333: Noun → 'kopi'    # asal: LX065
+C334: Noun → 'kain'    # asal: LX066
+C335: Noun → 'tegalan'    # asal: LX067
+C336: Noun → 'bale'    # asal: LX068
+C337: Noun → 'dapur'    # asal: LX069
+C338: Noun → 'sepatu'    # asal: LX070
+C339: Noun → 'selimut'    # asal: LX071
+C340: Noun → 'sayur'    # asal: LX072
+C341: Noun → 'bekel'    # asal: LX073
+C342: Adj → 'gede'    # asal: LX074
+C343: Adj → 'cenik'    # asal: LX075
+C344: Adj → 'barak'    # asal: LX076
+C345: Adj → 'anyar'    # asal: LX077
+C346: Adj → 'putih'    # asal: LX078
+C347: Adj → 'panes'    # asal: LX079
+C348: Adj → 'kuning'    # asal: LX080
+C349: Dem → 'ento'    # asal: LX081
+C350: Dem → 'ene'    # asal: LX082
+C351: Num → 'telung'    # asal: LX083
+C352: Num → 'patang'    # asal: LX084
+C353: Num → 'kalih'    # asal: LX085
+C354: Num → 'lima'    # asal: LX086
+C355: Num → 'dua'    # asal: LX087
+C356: Num → 'telu'    # asal: LX088
+C357: Num → 'pat'    # asal: LX089
+C358: Clf → 'bungkul'    # asal: LX090
+C359: Clf → 'ukud'    # asal: LX091
+C360: Clf → 'iji'    # asal: LX092
+C361: Adv → 'suba'    # asal: LX093
+C362: Adv → 'lakar'    # asal: LX094
+C363: Adv → 'biasane'    # asal: LX095
+C364: Adv → 'kari'    # asal: LX096
+C365: Adv → 'sedeng'    # asal: LX097
+C366: Adv → 'enu'    # asal: LX098
+C367: Prep → 'di'    # asal: LX102
+C368: Prep → 'ka'    # asal: LX103
+C369: Prep → 'uli'    # asal: LX104
+C370: Prep → 'ajak'    # asal: LX105
+C371: Prep → 'ring'    # asal: LX106
+C372: Verb_Trans → 'memula'    # asal: LX107
+C373: Verb_Trans → 'nyampat'    # asal: LX108
+C374: Verb_Trans → 'ngumbah'    # asal: LX109
+C375: Verb_Trans → 'meli'    # asal: LX110
+C376: Verb_Trans → 'ngaba'    # asal: LX111
+C377: Verb_Trans → 'ngadep'    # asal: LX112
+C378: Verb_Trans → 'nulis'    # asal: LX113
+C379: Verb_Trans → 'maca'    # asal: LX114
+C380: Verb_Trans → 'nyiram'    # asal: LX115
+C381: Verb_Trans → 'ngae'    # asal: LX116
+C382: Verb_Trans → 'nyemak'    # asal: LX117
+C383: Verb_Trans → 'mepe'    # asal: LX118
+C384: Verb_Trans → 'ngalap'    # asal: LX119
+C385: Verb_Trans → 'ningalin'    # asal: LX120
+C386: Verb_Trans → 'ngalih'    # asal: LX121
+C387: Verb_Trans → 'nyilih'    # asal: LX122
+C388: Verb_Trans → 'numbas'    # asal: LX123
+C389: Verb_Trans → 'nyuun'    # asal: LX124
+C390: Verb_Trans → 'ngubuh'    # asal: LX125
+C391: Verb_Trans → 'ngadol'    # asal: LX126
+C392: Verb_Trans → 'ngarit'    # asal: LX127
+C393: Verb_Trans → 'ngamah'    # asal: LX128
+C394: Verb_Trans → 'nginem'    # asal: LX129
+C395: Verb_Trans → 'negen'    # asal: LX130

@@ -1,0 +1,26 @@
+id,leaf_ok,span_ok,cat_ok,ok,pred_seg,gold_seg
+POS-01,True,True,True,True,S=i meme | P=meli | O=bé,S=I Meme | P=meli | O=bé
+POS-02,True,True,True,True,S=cerik-cerike | P=suba ngumbah | O=baju,S=Cerik-cerike | P=suba ngumbah | O=baju
+POS-03,True,True,True,True,S=ni made | P=nulis | O=surat,S=Ni Made | P=nulis | O=surat
+POS-04,True,True,True,True,S=meme | P=numbas | O=jaja,S=Meme | P=numbas | O=jaja
+POS-05,True,True,True,True,S=tiang | P=maca | O=buku,S=Tiang | P=maca | O=buku
+POS-06,True,True,True,True,S=i pekak | P=suba ngalih | O=kayu,S=I Pekak | P=suba ngalih | O=kayu
+POS-07,True,True,True,True,S=i wayan | P=nyampat | O=natah,S=I Wayan | P=nyampat | O=natah
+POS-08,True,True,True,True,S=i budi | P=ngarit | O=jukut,S=I Budi | P=ngarit | O=jukut
+POS-09,True,True,True,True,S=tiang | P=ngumbah | O=sepatu,S=tiang | P=ngumbah | O=sepatu
+POS-10,True,True,True,True,S=i nyoman | P=ngubuh | O=sampi,S=I Nyoman | P=ngubuh | O=sampi
+POS-11,True,True,True,True,S=i meme | P=ngae | O=jaja | Ket=di paon,S=I Meme | P=ngae | O=jaja | Ket=di paon
+POS-12,True,True,True,True,S=cerik-cerike | P=ningalin | O=kuluk | Ket=di carik,S=Cerik-cerike | P=ningalin | O=kuluk | Ket=di carik
+POS-13,True,True,True,True,S=i guru | P=maca | O=buku | Ket=di sekolah,S=I Guru | P=maca | O=buku | Ket=di sekolah
+POS-14,True,True,True,True,S=i bapa | P=biasane memula | O=jagung | Ket=di abian,S=I bapa | P=biasane memula | O=jagung | Ket=di abian
+POS-15,True,True,True,True,S=i beli | P=ngaba | O=yeh | Ket=uli carik,S=I Beli | P=ngaba | O=yeh | Ket=uli carik
+POS-16,True,True,True,True,S=mbok | P=lakar meli | O=bunga | Ket=mani,S=Mbok | P=lakar meli | O=bunga | Ket=mani
+POS-17,True,True,True,True,S=i kadek | P=nyuun | O=canang | Ket=ka pura,S=I Kadek | P=nyuun | O=canang | Ket=ka pura
+POS-18,True,True,True,True,S=i meme | P=ngumbah | O=selimut | Ket=ring umah,S=I meme | P=ngumbah | O=selimut | Ket=ring umah
+POS-19,True,True,True,True,S=ni made sari | P=ngadol | O=sayur | Ket=ring pasar,S=Ni Made Sari | P=ngadol | O=sayur | Ket=ring pasar
+POS-20,True,True,True,True,S=pekak | P=negen | O=kayu | Ket=uli tegalan,S=pekak | P=negen | O=kayu | Ket=uli tegalan
+POS-21,True,True,True,True,S=putu | P=meli | O=salak telung bungkul | Ket=di warung,S=Putu | P=meli | O=salak telung bungkul | Ket=di warung
+POS-22,True,True,True,True,S=made | P=lakar ngae | O=banten | Ket=ajak cerik-cerike,S=Made | P=lakar ngae | O=banten | Ket=ajak cerik-cerike
+POS-23,True,True,True,True,S=wayan | P=ngaba | O=bunga barak ento | Ket=ka pura,S=Wayan | P=ngaba | O=bunga barak ento | Ket=ka pura
+POS-24,True,True,True,True,S=murid anyar | P=sedeng nyemak | O=bunga putih | Ket=di abian,S=Murid anyar | P=sedeng nyemak | O=bunga putih | Ket=di abian
+POS-25,True,True,True,True,S=ni kadek | P=suba meli | O=jaja telu | Ket=tuni,S=Ni Kadek | P=suba meli | O=jaja telu | Ket=tuni

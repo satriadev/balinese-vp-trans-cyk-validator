@@ -1,0 +1,51 @@
+id,kalimat,n_token,gold_valid,pred_valid,hasil,n_parse,pola_pred,tipe_P_pred,segmentasi_pred,diagnostik
+POS-01,I Meme meli bé.,4,1,1,TP,1,S–P–O,VP_Trans,S=i meme | P=meli | O=bé,
+POS-02,Cerik-cerike suba ngumbah baju.,4,1,1,TP,1,S–P–O,VP_Trans,S=cerik-cerike | P=suba ngumbah | O=baju,
+POS-03,Ni Made nulis surat.,4,1,1,TP,1,S–P–O,VP_Trans,S=ni made | P=nulis | O=surat,
+POS-04,Meme numbas jaja.,3,1,1,TP,1,S–P–O,VP_Trans,S=meme | P=numbas | O=jaja,
+POS-05,Tiang maca buku.,3,1,1,TP,1,S–P–O,VP_Trans,S=tiang | P=maca | O=buku,
+POS-06,I Pekak suba ngalih kayu.,5,1,1,TP,1,S–P–O,VP_Trans,S=i pekak | P=suba ngalih | O=kayu,
+POS-07,I Wayan nyampat natah.,4,1,1,TP,1,S–P–O,VP_Trans,S=i wayan | P=nyampat | O=natah,
+POS-08,I Budi ngarit jukut.,4,1,1,TP,1,S–P–O,VP_Trans,S=i budi | P=ngarit | O=jukut,
+POS-09,Tiang ngumbah sepatu.,3,1,1,TP,1,S–P–O,VP_Trans,S=tiang | P=ngumbah | O=sepatu,
+POS-10,I Nyoman ngubuh sampi.,4,1,1,TP,1,S–P–O,VP_Trans,S=i nyoman | P=ngubuh | O=sampi,
+POS-11,I Meme ngae jaja di paon.,6,1,1,TP,1,S–P–O–Ket,VP_Trans,S=i meme | P=ngae | O=jaja | Ket=di paon,
+POS-12,Cerik-cerike ningalin kuluk di carik.,5,1,1,TP,1,S–P–O–Ket,VP_Trans,S=cerik-cerike | P=ningalin | O=kuluk | Ket=di carik,
+POS-13,I Guru maca buku di sekolah.,6,1,1,TP,1,S–P–O–Ket,VP_Trans,S=i guru | P=maca | O=buku | Ket=di sekolah,
+POS-14,I bapa biasane memula jagung di abian.,7,1,1,TP,1,S–P–O–Ket,VP_Trans,S=i bapa | P=biasane memula | O=jagung | Ket=di abian,
+POS-15,I Beli ngaba yeh uli carik.,6,1,1,TP,1,S–P–O–Ket,VP_Trans,S=i beli | P=ngaba | O=yeh | Ket=uli carik,
+POS-16,Mbok lakar meli bunga mani.,5,1,1,TP,1,S–P–O–Ket,VP_Trans,S=mbok | P=lakar meli | O=bunga | Ket=mani,
+POS-17,I Kadek nyuun canang ka pura.,6,1,1,TP,1,S–P–O–Ket,VP_Trans,S=i kadek | P=nyuun | O=canang | Ket=ka pura,
+POS-18,I meme ngumbah selimut ring umah.,6,1,1,TP,1,S–P–O–Ket,VP_Trans,S=i meme | P=ngumbah | O=selimut | Ket=ring umah,
+POS-19,Ni Made Sari ngadol sayur ring pasar.,7,1,1,TP,1,S–P–O–Ket,VP_Trans,S=ni made sari | P=ngadol | O=sayur | Ket=ring pasar,
+POS-20,Pekak negen kayu uli tegalan.,5,1,1,TP,1,S–P–O–Ket,VP_Trans,S=pekak | P=negen | O=kayu | Ket=uli tegalan,
+POS-21,Putu meli salak telung bungkul di warung.,7,1,1,TP,1,S–P–O–Ket,VP_Trans,S=putu | P=meli | O=salak telung bungkul | Ket=di warung,
+POS-22,Made lakar ngae banten ajak cerik-cerike.,6,1,1,TP,1,S–P–O–Ket,VP_Trans,S=made | P=lakar ngae | O=banten | Ket=ajak cerik-cerike,
+POS-23,Wayan ngaba bunga barak ento ka pura.,7,1,1,TP,1,S–P–O–Ket,VP_Trans,S=wayan | P=ngaba | O=bunga barak ento | Ket=ka pura,
+POS-24,Murid anyar sedeng nyemak bunga putih di abian.,8,1,1,TP,1,S–P–O–Ket,VP_Trans,S=murid anyar | P=sedeng nyemak | O=bunga putih | Ket=di abian,
+POS-25,Ni Kadek suba meli jaja telu tuni.,7,1,1,TP,1,S–P–O–Ket,VP_Trans,S=ni kadek | P=suba meli | O=jaja telu | Ket=tuni,
+NEG-01,I Meme suba nyampat.,4,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,4); sel kosong"
+NEG-02,Ni Luh ngae di pasar.,5,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,5); sel kosong"
+NEG-03,Ngumbah baju ring umah.,4,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,4); isi sel: {X2}"
+NEG-04,I Made surat nulis.,4,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,4); sel kosong"
+NEG-05,I Meme nyiram di natah bunga.,6,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,6); sel kosong"
+NEG-06,I Bapa jagung di abian.,5,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,5); sel kosong"
+NEG-07,I Wayan ngeling di natah.,5,0,0,TN,0,,,,"token tidak ada di leksikon: ngeling | K tidak ditemukan pada sel rentang penuh (1,5); sel kosong"
+NEG-08,Nasine panes.,2,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,2); sel kosong"
+NEG-09,I Bapa guru di sekolah.,5,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,5); sel kosong"
+NEG-10,I Meme di paon.,4,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,4); isi sel: {X3}"
+NEG-11,I Bapa memula jagung di.,5,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,5); sel kosong"
+NEG-12,I Bapa memula biasane jagung.,5,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,5); sel kosong"
+NEG-13,Ketut di ngumbah baju.,4,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,4); sel kosong"
+NEG-14,Nyoman meli gede bé di peken.,6,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,6); sel kosong"
+NEG-15,Meme numbas nulis di pasar.,5,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,5); sel kosong"
+NEG-16,Tiang suba barak buku.,4,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,4); sel kosong"
+NEG-17,I numbas jaja di pasar.,5,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,5); sel kosong"
+NEG-18,I jagung nyampat natah.,4,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,4); sel kosong"
+NEG-19,Tiang lakar suba maca buku.,5,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,5); sel kosong"
+NEG-20,Pekak negen kayu uli.,4,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,4); sel kosong"
+NEG-21,"Di peken, I Meme meli bé.",6,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,6); sel kosong"
+NEG-22,Jaje katumbas baan meme.,4,0,0,TN,0,,,,"token tidak ada di leksikon: jaje, katumbas, baan | K tidak ditemukan pada sel rentang penuh (1,4); sel kosong"
+NEG-23,Meme numbas jaja lan nyampat natah.,6,0,0,TN,0,,,,"token tidak ada di leksikon: lan | K tidak ditemukan pada sel rentang penuh (1,6); sel kosong"
+NEG-24,I meme meli kopi di pasar tuni.,7,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,7); sel kosong"
+NEG-25,I Wayan jani nyampat natah.,5,0,0,TN,0,,,,"K tidak ditemukan pada sel rentang penuh (1,5); sel kosong"

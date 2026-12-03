@@ -1,0 +1,558 @@
+{
+  "confusion": {
+    "TP": 25,
+    "FP": 0,
+    "TN": 25,
+    "FN": 0,
+    "N": 50,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "pattern": {
+    "n_tp": 25,
+    "pattern_ok": 25,
+    "type_ok": 25,
+    "both_ok": 25,
+    "wrong": []
+  },
+  "trees": {
+    "n": 25,
+    "ok": 25
+  },
+  "timing": [
+    {
+      "n": 2,
+      "sentences": 1,
+      "runs": 200,
+      "mean_ms": 0.0018575800000000002,
+      "median_ms": 0.0017894999999999999,
+      "min_ms": 0.001613,
+      "max_ms": 0.005935
+    },
+    {
+      "n": 3,
+      "sentences": 3,
+      "runs": 600,
+      "mean_ms": 0.009013485,
+      "median_ms": 0.003952,
+      "min_ms": 0.003459,
+      "max_ms": 2.895771
+    },
+    {
+      "n": 4,
+      "sentences": 15,
+      "runs": 3000,
+      "mean_ms": 0.0066479646666666664,
+      "median_ms": 0.005828,
+      "min_ms": 0.002298,
+      "max_ms": 1.620227
+    },
+    {
+      "n": 5,
+      "sentences": 14,
+      "runs": 2800,
+      "mean_ms": 0.007815713928571428,
+      "median_ms": 0.0077665,
+      "min_ms": 0.004645,
+      "max_ms": 0.103902
+    },
+    {
+      "n": 6,
+      "sentences": 10,
+      "runs": 2000,
+      "mean_ms": 0.0119528745,
+      "median_ms": 0.011432,
+      "min_ms": 0.007282,
+      "max_ms": 1.310694
+    },
+    {
+      "n": 7,
+      "sentences": 6,
+      "runs": 1200,
+      "mean_ms": 0.017013364166666666,
+      "median_ms": 0.016261499999999998,
+      "min_ms": 0.013507,
+      "max_ms": 0.050677
+    },
+    {
+      "n": 8,
+      "sentences": 1,
+      "runs": 200,
+      "mean_ms": 0.01833232,
+      "median_ms": 0.017548,
+      "min_ms": 0.01672,
+      "max_ms": 0.044088
+    }
+  ],
+  "env": {
+    "python": "3.12.3",
+    "os": "Linux-6.18.44-fc-v1045-x86_64-with-glibc2.39",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "cores": 1
+  },
+  "grammar_comparison": [
+    {
+      "name": "Individu 001",
+      "rules": 85,
+      "cnf_rules": 212,
+      "conf": {
+        "TP": 11,
+        "FP": 1,
+        "TN": 24,
+        "FN": 14,
+        "N": 50,
+        "accuracy": 0.7,
+        "precision": 0.9166666666666666,
+        "recall": 0.44,
+        "f1": 0.5945945945945945
+      },
+      "conf_own": {
+        "TP": 9,
+        "FP": 0,
+        "TN": 9,
+        "FN": 0,
+        "N": 18,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "conf_other": {
+        "TP": 2,
+        "FP": 1,
+        "TN": 15,
+        "FN": 14,
+        "N": 32,
+        "accuracy": 0.53125,
+        "precision": 0.6666666666666666,
+        "recall": 0.125,
+        "f1": 0.21052631578947367
+      },
+      "errors": [
+        [
+          "POS-04",
+          "Meme numbas jaja.",
+          "FN",
+          "numbas"
+        ],
+        [
+          "POS-05",
+          "Tiang maca buku.",
+          "FN",
+          "tiang"
+        ],
+        [
+          "POS-06",
+          "I Pekak suba ngalih kayu.",
+          "FN",
+          "pekak"
+        ],
+        [
+          "POS-08",
+          "I Budi ngarit jukut.",
+          "FN",
+          "budi, ngarit, jukut"
+        ],
+        [
+          "POS-09",
+          "Tiang ngumbah sepatu.",
+          "FN",
+          "tiang, sepatu"
+        ],
+        [
+          "POS-10",
+          "I Nyoman ngubuh sampi.",
+          "FN",
+          "ngubuh"
+        ],
+        [
+          "POS-15",
+          "I Beli ngaba yeh uli carik.",
+          "FN",
+          "beli, yeh"
+        ],
+        [
+          "POS-16",
+          "Mbok lakar meli bunga mani.",
+          "FN",
+          "mbok, mani"
+        ],
+        [
+          "POS-17",
+          "I Kadek nyuun canang ka pura.",
+          "FN",
+          "kadek, nyuun, canang"
+        ],
+        [
+          "POS-18",
+          "I meme ngumbah selimut ring umah.",
+          "FN",
+          "selimut, ring"
+        ],
+        [
+          "POS-19",
+          "Ni Made Sari ngadol sayur ring pasar.",
+          "FN",
+          "sari, ngadol, sayur, ring, pasar"
+        ],
+        [
+          "POS-20",
+          "Pekak negen kayu uli tegalan.",
+          "FN",
+          "pekak, negen, tegalan"
+        ],
+        [
+          "POS-24",
+          "Murid anyar sedeng nyemak bunga putih di abian.",
+          "FN",
+          "murid, anyar, sedeng, putih"
+        ],
+        [
+          "POS-25",
+          "Ni Kadek suba meli jaja telu tuni.",
+          "FN",
+          "kadek, telu, tuni"
+        ],
+        [
+          "NEG-18",
+          "I jagung nyampat natah.",
+          "FP",
+          ""
+        ]
+      ]
+    },
+    {
+      "name": "Individu 004",
+      "rules": 83,
+      "cnf_rules": 191,
+      "conf": {
+        "TP": 10,
+        "FP": 1,
+        "TN": 24,
+        "FN": 15,
+        "N": 50,
+        "accuracy": 0.68,
+        "precision": 0.9090909090909091,
+        "recall": 0.4,
+        "f1": 0.5555555555555556
+      },
+      "conf_own": {
+        "TP": 8,
+        "FP": 0,
+        "TN": 8,
+        "FN": 0,
+        "N": 16,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "conf_other": {
+        "TP": 2,
+        "FP": 1,
+        "TN": 16,
+        "FN": 15,
+        "N": 34,
+        "accuracy": 0.5294117647058824,
+        "precision": 0.6666666666666666,
+        "recall": 0.11764705882352941,
+        "f1": 0.2
+      },
+      "errors": [
+        [
+          "POS-01",
+          "I Meme meli bé.",
+          "FN",
+          "bé"
+        ],
+        [
+          "POS-02",
+          "Cerik-cerike suba ngumbah baju.",
+          "FN",
+          "cerik-cerike, ngumbah"
+        ],
+        [
+          "POS-08",
+          "I Budi ngarit jukut.",
+          "FN",
+          "budi, ngarit, jukut"
+        ],
+        [
+          "POS-09",
+          "Tiang ngumbah sepatu.",
+          "FN",
+          "ngumbah, sepatu"
+        ],
+        [
+          "POS-10",
+          "I Nyoman ngubuh sampi.",
+          "FN",
+          "nyoman, ngubuh"
+        ],
+        [
+          "POS-11",
+          "I Meme ngae jaja di paon.",
+          "FN",
+          "ngae, paon"
+        ],
+        [
+          "POS-12",
+          "Cerik-cerike ningalin kuluk di carik.",
+          "FN",
+          "cerik-cerike, ningalin, kuluk"
+        ],
+        [
+          "POS-13",
+          "I Guru maca buku di sekolah.",
+          "FN",
+          "sekolah"
+        ],
+        [
+          "POS-18",
+          "I meme ngumbah selimut ring umah.",
+          "FN",
+          "ngumbah, selimut, ring, umah"
+        ],
+        [
+          "POS-19",
+          "Ni Made Sari ngadol sayur ring pasar.",
+          "FN",
+          "sari, ngadol, sayur, ring"
+        ],
+        [
+          "POS-20",
+          "Pekak negen kayu uli tegalan.",
+          "FN",
+          "negen, tegalan"
+        ],
+        [
+          "POS-21",
+          "Putu meli salak telung bungkul di warung.",
+          "FN",
+          "salak, telung, bungkul, warung"
+        ],
+        [
+          "POS-22",
+          "Made lakar ngae banten ajak cerik-cerike.",
+          "FN",
+          "ngae, banten, ajak, cerik-cerike"
+        ],
+        [
+          "POS-23",
+          "Wayan ngaba bunga barak ento ka pura.",
+          "FN",
+          "ento"
+        ],
+        [
+          "POS-25",
+          "Ni Kadek suba meli jaja telu tuni.",
+          "FN",
+          "telu"
+        ],
+        [
+          "NEG-18",
+          "I jagung nyampat natah.",
+          "FP",
+          ""
+        ]
+      ]
+    },
+    {
+      "name": "Individu 015",
+      "rules": 102,
+      "cnf_rules": 218,
+      "conf": {
+        "TP": 8,
+        "FP": 0,
+        "TN": 25,
+        "FN": 17,
+        "N": 50,
+        "accuracy": 0.66,
+        "precision": 1.0,
+        "recall": 0.32,
+        "f1": 0.48484848484848486
+      },
+      "conf_own": {
+        "TP": 3,
+        "FP": 0,
+        "TN": 8,
+        "FN": 5,
+        "N": 16,
+        "accuracy": 0.6875,
+        "precision": 1.0,
+        "recall": 0.375,
+        "f1": 0.5454545454545454
+      },
+      "conf_other": {
+        "TP": 5,
+        "FP": 0,
+        "TN": 17,
+        "FN": 12,
+        "N": 34,
+        "accuracy": 0.6470588235294118,
+        "precision": 1.0,
+        "recall": 0.29411764705882354,
+        "f1": 0.45454545454545453
+      },
+      "errors": [
+        [
+          "POS-01",
+          "I Meme meli bé.",
+          "FN",
+          "bé"
+        ],
+        [
+          "POS-02",
+          "Cerik-cerike suba ngumbah baju.",
+          "FN",
+          "cerik-cerike, ngumbah, baju"
+        ],
+        [
+          "POS-04",
+          "Meme numbas jaja.",
+          "FN",
+          "numbas"
+        ],
+        [
+          "POS-08",
+          "I Budi ngarit jukut.",
+          "FN",
+          "budi"
+        ],
+        [
+          "POS-09",
+          "Tiang ngumbah sepatu.",
+          "FN",
+          "ngumbah, sepatu"
+        ],
+        [
+          "POS-11",
+          "I Meme ngae jaja di paon.",
+          "FN",
+          "paon"
+        ],
+        [
+          "POS-12",
+          "Cerik-cerike ningalin kuluk di carik.",
+          "FN",
+          "cerik-cerike, ningalin, kuluk"
+        ],
+        [
+          "POS-15",
+          "I Beli ngaba yeh uli carik.",
+          "FN",
+          "beli, yeh"
+        ],
+        [
+          "POS-16",
+          "Mbok lakar meli bunga mani.",
+          "FN",
+          "mbok"
+        ],
+        [
+          "POS-17",
+          "I Kadek nyuun canang ka pura.",
+          "FN",
+          "canang"
+        ],
+        [
+          "POS-18",
+          "I meme ngumbah selimut ring umah.",
+          "FN",
+          "ngumbah, selimut, ring, umah"
+        ],
+        [
+          "POS-19",
+          "Ni Made Sari ngadol sayur ring pasar.",
+          "FN",
+          "sari, sayur, ring"
+        ],
+        [
+          "POS-20",
+          "Pekak negen kayu uli tegalan.",
+          "FN",
+          "negen"
+        ],
+        [
+          "POS-21",
+          "Putu meli salak telung bungkul di warung.",
+          "FN",
+          "putu, salak, telung, bungkul, warung"
+        ],
+        [
+          "POS-22",
+          "Made lakar ngae banten ajak cerik-cerike.",
+          "FN",
+          "ajak, cerik-cerike"
+        ],
+        [
+          "POS-23",
+          "Wayan ngaba bunga barak ento ka pura.",
+          "FN",
+          "ento"
+        ],
+        [
+          "POS-24",
+          "Murid anyar sedeng nyemak bunga putih di abian.",
+          "FN",
+          "murid, sedeng"
+        ]
+      ]
+    },
+    {
+      "name": "Gabungan v1",
+      "rules": 156,
+      "cnf_rules": 395,
+      "conf": {
+        "TP": 25,
+        "FP": 0,
+        "TN": 25,
+        "FN": 0,
+        "N": 50,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "conf_own": {
+        "TP": 25,
+        "FP": 0,
+        "TN": 25,
+        "FN": 0,
+        "N": 50,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "conf_other": {
+        "TP": 25,
+        "FP": 0,
+        "TN": 25,
+        "FN": 0,
+        "N": 50,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "errors": []
+    }
+  ],
+  "pool90": {
+    "TP": 45,
+    "FP": 0,
+    "TN": 45,
+    "FN": 0,
+    "N": 90,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "cnf_rules": 395,
+  "cfg_rules": 156,
+  "ambiguous": []
+}

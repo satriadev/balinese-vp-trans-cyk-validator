@@ -1,0 +1,91 @@
+asal,kalimat_bali,gold_valid,gold_segmentasi,gold_pola
+2508561001:K1-P01,I Meme meli bé.,1,S=I Meme | P=meli | O=bé,S–P–O
+2508561001:K1-P02,Wayan nyampat natah.,1,S=Wayan | P=nyampat | O=natah,S–P–O
+2508561001:K1-P03,Cerik-cerike suba ngumbah baju.,1,S=Cerik-cerike | P=suba ngumbah | O=baju,S–P–O
+2508561001:K1-P04,Ni Made nulis surat.,1,S=Ni Made | P=nulis | O=surat,S–P–O
+2508561001:K1-P05,Nyoman lakar ngalap biu.,1,S=Nyoman | P=lakar ngalap | O=biu,S–P–O
+2508561001:K1-P06,I Meme ngae jaja di paon.,1,S=I Meme | P=ngae | O=jaja | Ket=di paon,S–P–O–Ket
+2508561001:K1-P07,Ketut nyiram bunga di natah.,1,S=Ketut | P=nyiram | O=bunga | Ket=di natah,S–P–O–Ket
+2508561001:K1-P08,I Bapa ngalih kayu di abian.,1,S=I Bapa | P=ngalih | O=kayu | Ket=di abian,S–P–O–Ket
+2508561001:K1-P09,Cerik-cerike ningalin kuluk di carik.,1,S=Cerik-cerike | P=ningalin | O=kuluk | Ket=di carik,S–P–O–Ket
+2508561001:K1-P10,I Guru maca buku di sekolah.,1,S=I Guru | P=maca | O=buku | Ket=di sekolah,S–P–O–Ket
+2508561001:K1-P11,I Bapa biasane ngadep sampi gede di peken.,1,S=I Bapa | P=biasane ngadep | O=sampi gede | Ket=di peken,S–P–O–Ket
+2508561001:K1-P12,Putu meli salak telung bungkul di warung.,1,S=Putu | P=meli | O=salak telung bungkul | Ket=di warung,S–P–O–Ket
+2508561001:K1-P13,Ni Luh suba nyemak tiuk cenik uli paon.,1,S=Ni Luh | P=suba nyemak | O=tiuk cenik | Ket=uli paon,S–P–O–Ket
+2508561001:K1-P14,Made lakar ngae banten ajak cerik-cerike.,1,S=Made | P=lakar ngae | O=banten | Ket=ajak cerik-cerike,S–P–O–Ket
+2508561001:K1-P15,Wayan ngaba bunga barak ento ka pura.,1,S=Wayan | P=ngaba | O=bunga barak ento | Ket=ka pura,S–P–O–Ket
+2508561001:K1-N01,I Meme suba nyampat.,0,,—
+2508561001:K1-N02,Ngaba tas di sekolah.,0,,—
+2508561001:K1-N03,Wayan baju ngumbah.,0,,—
+2508561001:K1-N04,I Meme nyiram di natah bunga.,0,,—
+2508561001:K1-N05,I Bapa memula jagung di.,0,,—
+2508561001:K1-N06,I Bapa memula biasane jagung.,0,,—
+2508561001:K1-N07,Ketut di ngumbah baju.,0,,—
+2508561001:K1-N08,Nyoman meli gede bé di peken.,0,,—
+2508561001:K1-N09,Cerik-cerike suba pules.,0,,—
+2508561001:K1-N10,I Bapa guru di sekolah.,0,,—
+2508561001:K1-N11,Bunga ento barak.,0,,—
+2508561001:K1-N12,I Meme di paon.,0,,—
+2508561001:K1-N13,I Bapa di abian memula jagung.,0,,—
+2508561001:K1-N14,Putu ngaba tas uli umah ka sekolah.,0,,—
+2508561001:K1-N15,"Di peken, I Meme meli bé.",0,,—
+2508561004:P01,I Made nulis surat.,1,S=I Made | P=nulis | O=surat,S–P–O
+2508561004:P02,Meme numbas jaja.,1,S=Meme | P=numbas | O=jaja,S–P–O
+2508561004:P03,Tiang maca buku.,1,S=Tiang | P=maca | O=buku,S–P–O
+2508561004:P04,Ni Luh nyampat natah.,1,S=Ni Luh | P=nyampat | O=natah,S–P–O
+2508561004:P05,I Pekak suba ngalih kayu.,1,S=I Pekak | P=suba ngalih | O=kayu,S–P–O
+2508561004:P06,I bapa biasane memula jagung di abian.,1,S=I bapa | P=biasane memula | O=jagung | Ket=di abian,S–P–O–Ket
+2508561004:P07,Ni Dadong ngadep bebek di pasar.,1,S=Ni Dadong | P=ngadep | O=bebek | Ket=di pasar,S–P–O–Ket
+2508561004:P08,I Beli ngaba yeh uli carik.,1,S=I Beli | P=ngaba | O=yeh | Ket=uli carik,S–P–O–Ket
+2508561004:P09,Mbok lakar meli bunga mani.,1,S=Mbok | P=lakar meli | O=bunga | Ket=mani,S–P–O–Ket
+2508561004:P10,I Kadek nyuun canang ka pura.,1,S=I Kadek | P=nyuun | O=canang | Ket=ka pura,S–P–O–Ket
+2508561004:P11,Ia numbas baju barak di toko.,1,S=Ia | P=numbas | O=baju barak | Ket=di toko,S–P–O–Ket
+2508561004:P12,I Wayan ngadep sampi kalih ukud ka pasar.,1,S=I Wayan | P=ngadep | O=sampi kalih ukud | Ket=ka pasar,S–P–O–Ket
+2508561004:P13,Iraga lakar memula biu di tegal.,1,S=Iraga | P=lakar memula | O=biu | Ket=di tegal,S–P–O–Ket
+2508561004:P14,I Putu enu maca buku cenik.,1,S=I Putu | P=enu maca | O=buku cenik,S–P–O
+2508561004:P15,Murid anyar sedeng nyemak bunga putih di abian.,1,S=Murid anyar | P=sedeng nyemak | O=bunga putih | Ket=di abian,S–P–O–Ket
+2508561004:N01,I Kadek nyuun ka pura.,0,,—
+2508561004:N02,Numbas jaja di pasar.,0,,—
+2508561004:N03,I Made surat nulis.,0,,—
+2508561004:N04,I Bapa jagung di abian.,0,,—
+2508561004:N05,Meme numbas jaja di.,0,,—
+2508561004:N06,Meme numbas nulis di pasar.,0,,—
+2508561004:N07,Tiang suba barak buku.,0,,—
+2508561004:N08,I numbas jaja di pasar.,0,,—
+2508561004:N09,I Wayan ngeling di natah.,0,,—
+2508561004:N10,Bajune barak.,0,,—
+2508561004:N11,Meme tiang guru.,0,,—
+2508561004:N12,I Bapa di abian.,0,,—
+2508561004:N13,Di pasar meme numbas jaja.,0,,—
+2508561004:N14,Jaje katumbas baan meme.,0,,—
+2508561004:N15,Meme numbas jaja lan nyampat natah.,0,,—
+2508561015:P01,I Wayan nyampat natah.,1,S=I Wayan | P=nyampat | O=natah,S–P–O
+2508561015:P02,I Budi ngarit jukut.,1,S=I Budi | P=ngarit | O=jukut,S–P–O
+2508561015:P03,Tiang ngumbah sepatu.,1,S=tiang | P=ngumbah | O=sepatu,S–P–O
+2508561015:P04,Ni Luh ngae jaja.,1,S=Ni Luh | P=ngae | O=jaja,S–P–O
+2508561015:P05,I Nyoman ngubuh sampi.,1,S=I Nyoman | P=ngubuh | O=sampi,S–P–O
+2508561015:P06,I bapa biasane memula jagung di abian.,1,S=I bapa | P=biasane memula | O=jagung | Ket=di abian,S–P–O–Ket
+2508561015:P07,I meme ngumbah selimut ring umah.,1,S=I meme | P=ngumbah | O=selimut | Ket=ring umah,S–P–O–Ket
+2508561015:P08,Ni Made nyiram bunga di natah.,1,S=Ni Made | P=nyiram | O=bunga | Ket=di natah,S–P–O–Ket
+2508561015:P09,Ni Made Sari ngadol sayur ring pasar.,1,S=Ni Made Sari | P=ngadol | O=sayur | Ket=ring pasar,S–P–O–Ket
+2508561015:P10,Pekak negen kayu uli tegalan.,1,S=pekak | P=negen | O=kayu | Ket=uli tegalan,S–P–O–Ket
+2508561015:P11,Ia kari ngamah nasi panes.,1,S=ia | P=kari ngamah | O=nasi panes,S–P–O
+2508561015:P12,Adine lakar ngaba bekel ka sekolah.,1,S=adine | P=lakar ngaba | O=bekel | Ket=ka sekolah,S–P–O–Ket
+2508561015:P13,Ni Kadek suba meli jaja telu tuni.,1,S=Ni Kadek | P=suba meli | O=jaja telu | Ket=tuni,S–P–O–Ket
+2508561015:P14,Tiang lakar nulis surat di bale.,1,S=tiang | P=lakar nulis | O=surat | Ket=di bale,S–P–O–Ket
+2508561015:P15,Dadong biasane nyuun banten gede ka pura.,1,S=dadong | P=biasane nyuun | O=banten gede | Ket=ka pura,S–P–O–Ket
+2508561015:N01,I bapa biasane memula.,0,,—
+2508561015:N02,Ni Luh ngae di pasar.,0,,—
+2508561015:N03,Ngumbah baju ring umah.,0,,—
+2508561015:N04,Tiang maca di bale buku.,0,,—
+2508561015:N05,I Wayan nyampat barak natah.,0,,—
+2508561015:N06,I jagung nyampat natah.,0,,—
+2508561015:N07,Tiang lakar suba maca buku.,0,,—
+2508561015:N08,Pekak negen kayu uli.,0,,—
+2508561015:N09,I Wayan suba teka.,0,,—
+2508561015:N10,Nasine panes.,0,,—
+2508561015:N11,I Bapa guru.,0,,—
+2508561015:N12,I Wayan di pasar.,0,,—
+2508561015:N13,Di pasar I meme meli kopi.,0,,—
+2508561015:N14,I meme meli kopi di pasar tuni.,0,,—
+2508561015:N15,I Wayan jani nyampat natah.,0,,—
